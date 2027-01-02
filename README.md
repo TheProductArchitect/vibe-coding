@@ -5,7 +5,7 @@
 ### Build Real Web Apps with AI — Zero Coding Required
 
 [![Deploy to GitHub Pages](https://github.com/TheProductArchitect/vibe-coding/actions/workflows/deploy.yml/badge.svg)](https://github.com/TheProductArchitect/vibe-coding/actions/workflows/deploy.yml)
-[![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red.svg)](#license)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **[🌐 Visit the Live Site →](https://vibe-coding.venugopinath.me/)**
 
@@ -80,6 +80,4 @@ The site will be running at **http://localhost:3000**.
 
 ## License
 
-© 2026 Venu Gopinath. All rights reserved.
-
-This project and its contents — including all code, text, design, and educational materials — are the intellectual property of Venu Gopinath. Unauthorized reproduction, distribution, or commercial use of any part of this project is strictly prohibited without prior written permission.
+[MIT](LICENSE). You can use, change and share it, as long as you keep the licence notice.
